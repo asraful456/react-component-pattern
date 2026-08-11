@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.navbar-brand {
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+@keyframes slideDownFade {
+  0% {
+    opacity: 0;
+    transform: translateY(-40px); /* Starts higher up */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);    /* Slides down to original place */
+  }
+}
+
+.animate-slide-down {
+  /* Runs once on page load for 0.8 seconds */
+  animation: slideDownFade 0.8s ease-out forwards;
+}
+
