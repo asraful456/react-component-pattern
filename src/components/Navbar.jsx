@@ -30,9 +30,13 @@ export default function Navbar() {
 
           {/* Right Buttons (Sign In & Register) */}
           <div className="hidden lg:flex items-center space-x-4">
-            <a href="#" className="text-gray-700 hover:text-[#8CC63F] font-semibold text-sm tracking-wider transition-colors px-3 py-2">
+            {/* Sign In Link Update */}
+            <Link 
+              to="/login" 
+              className="text-gray-700 hover:text-[#8CC63F] font-semibold text-sm tracking-wider transition-colors px-3 py-2"
+            >
               Sign In
-            </a>
+            </Link>
             <Link 
               to="/register" 
               className="bg-[#8CC63F] hover:bg-[#7ab235] text-white font-semibold text-sm tracking-wider px-5 py-2.5 rounded-full transition-colors shadow-sm"
@@ -43,9 +47,13 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <div className="flex items-center lg:hidden space-x-3">
-            <a href="#" className="text-xs font-semibold text-gray-700 bg-gray-100 px-3 py-1.5 rounded-md">
+            {/* Sign In Link Update (Mobile Top Bar) */}
+            <Link 
+              to="/login" 
+              className="text-xs font-semibold text-gray-700 bg-gray-100 hover:bg-gray-200 px-3 py-1.5 rounded-md transition"
+            >
               Sign In
-            </a>
+            </Link>
             <button 
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="text-gray-700 hover:text-[#8CC63F] focus:outline-none"
@@ -66,7 +74,7 @@ export default function Navbar() {
       {/* Mobile Menu Dropdown */}
       {isMobileMenuOpen && (
         <div className="lg:hidden bg-white border-b border-gray-100 px-4 pt-2 pb-6 space-y-3">
-          <Link to="/" className="block text-[#8CC63F] font-semibold text-sm uppercase tracking-wider py-1">Home</Link>
+          <Link to="/" className="block text-[#8CC63F] font-semibold text-sm uppercase tracking-wider py-1" onClick={() => setIsMobileMenuOpen(false)}>Home</Link>
           <a href="#" className="block text-gray-700 hover:text-[#8CC63F] font-medium text-sm uppercase tracking-wider py-1">About</a>
           <a href="#" className="block text-gray-700 hover:text-[#8CC63F] font-medium text-sm uppercase tracking-wider py-1">Pages</a>
           <a href="#" className="block text-gray-700 hover:text-[#8CC63F] font-medium text-sm uppercase tracking-wider py-1">Our Product</a>
@@ -75,8 +83,21 @@ export default function Navbar() {
           <a href="#" className="block text-gray-700 hover:text-[#8CC63F] font-medium text-sm uppercase tracking-wider py-1">Contact</a>
           
           <div className="pt-2 flex items-center space-x-3 border-t border-gray-100">
-            <a href="#" className="w-full text-center text-gray-700 border border-gray-300 py-2 rounded-lg text-sm font-semibold">Sign In</a>
-            <Link to="/register" className="w-full text-center bg-[#8CC63F] text-white py-2 rounded-lg text-sm font-semibold">Register</Link>
+            {/* Sign In Link Update (Mobile Dropdown) */}
+            <Link 
+              to="/login" 
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="w-full text-center text-gray-700 border border-gray-300 py-2 rounded-lg text-sm font-semibold hover:bg-gray-50 transition"
+            >
+              Sign In
+            </Link>
+            <Link 
+              to="/register" 
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="w-full text-center bg-[#8CC63F] text-white py-2 rounded-lg text-sm font-semibold hover:bg-[#7ab235] transition"
+            >
+              Register
+            </Link>
           </div>
         </div>
       )}
