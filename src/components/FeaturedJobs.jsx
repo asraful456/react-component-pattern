@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MapPin, Briefcase, Bookmark, ArrowRight, Building2, Clock, X, Upload } from 'lucide-react';
 

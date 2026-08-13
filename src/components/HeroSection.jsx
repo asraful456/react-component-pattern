@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Search, MapPin, ChevronDown, SlidersHorizontal } from 'lucide-react';
 
 export default function HeroSection() {

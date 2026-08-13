@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 // কাউন্টার এনিমেশন কম্পোনেন্ট
 function AnimatedCounter({ target, suffix = '', decimals = 0, isComma = false, duration = 2000 }) {
